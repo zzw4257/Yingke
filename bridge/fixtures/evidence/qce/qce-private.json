@@ -1,0 +1,18 @@
+{
+  "messages": [
+    {
+      "id": "qce-1",
+      "sender": "我",
+      "timestamp": "2025-12-20T20:00:00+08:00",
+      "type": "text",
+      "content": "你今天发的那个表情我又想笑了。"
+    },
+    {
+      "id": "qce-2",
+      "sender": "TA-B",
+      "timestamp": "2025-12-20T20:01:00+08:00",
+      "type": "emoji",
+      "content": "歪头小狗"
+    }
+  ]
+}

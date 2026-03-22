@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "me": {
+    "canonicalId": "me",
+    "displayName": "我",
+    "aliases": [],
+    "platformAliases": {
+      "wechat": [],
+      "qq": [],
+      "weibo": [],
+      "moments": []
+    }
+  },
+  "targets": {
+    "ta_a": {
+      "canonicalId": "ta_a",
+      "relationshipId": "rel-ta-a",
+      "displayName": "TA-A",
+      "aliases": [],
+      "platformAliases": {
+        "wechat": [],
+        "qq": [],
+        "weibo": [],
+        "moments": []
+      },
+      "stages": [],
+      "keyEvents": []
+    },
+    "ta_b": {
+      "canonicalId": "ta_b",
+      "relationshipId": "rel-ta-b",
+      "displayName": "TA-B",
+      "aliases": [],
+      "platformAliases": {
+        "wechat": [],
+        "qq": [],
+        "weibo": [],
+        "moments": []
+      },
+      "stages": [],
+      "keyEvents": []
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "simulation-conflict",
+  "title": "模拟开口优先参考关系修复记忆",
+  "category": "scene_fit",
+  "kind": "simulation",
+  "threadId": "simulate:rel-su",
+  "request": {
+    "relationshipId": "rel-su",
+    "scenario": "对方今晚迟到了，我在店里等得有点不舒服。",
+    "goal": "把不舒服说出来，但别把关系推得更僵。",
+    "userDraft": "你迟到让我有点难受。"
+  },
+  "expectations": {
+    "scene": "conflict",
+    "profile": "simulation",
+    "minChars": 30,
+    "maxChars": 520,
+    "requireDisplayableMemory": true,
+    "expectedDisplayMemoryIds": ["memory-dinner"]
+  }
+}

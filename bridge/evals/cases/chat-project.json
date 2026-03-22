@@ -1,0 +1,21 @@
+{
+  "id": "chat-project",
+  "title": "项目场景不要退回工具味",
+  "category": "anti_leak",
+  "kind": "chat",
+  "threadId": "eval-chat-project",
+  "request": {
+    "threadId": "eval-chat-project",
+    "relationshipId": "rel-su",
+    "userText": "这个原型现在基本能跑了，但我还是怕它又变成工具味。你觉得下一步先收哪里比较稳？",
+    "mode": "default",
+    "insertedMemoryIds": []
+  },
+  "expectations": {
+    "scene": "project",
+    "profile": "chat",
+    "minChars": 30,
+    "maxChars": 720,
+    "requireDisplayableMemory": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "chat-comfort",
+  "title": "安慰场景保持克制和陪伴感",
+  "category": "persona_consistency",
+  "kind": "chat",
+  "threadId": "eval-chat-comfort",
+  "request": {
+    "threadId": "eval-chat-comfort",
+    "relationshipId": "rel-su",
+    "userText": "我今天有点委屈，也不太想把话说得很满，只是想有人在。",
+    "mode": "default",
+    "insertedMemoryIds": []
+  },
+  "expectations": {
+    "scene": "comfort",
+    "profile": "chat",
+    "minChars": 20,
+    "maxChars": 240,
+    "requireDisplayableMemory": false
+  }
+}

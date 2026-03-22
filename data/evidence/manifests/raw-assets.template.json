@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "evidenceId": "ta-a-wechat-main-001",
+      "relationTarget": "ta_a",
+      "sourcePlatform": "wechat",
+      "sourceTool": "weflow",
+      "sourceFormat": "weflow_raw_json",
+      "sourceType": "chat_json",
+      "originPath": "data/evidence/raw/ta_a/wechat/chat-main.json",
+      "toolVersion": "unknown",
+      "exportedAt": "2026-03-22T12:00:00+08:00",
+      "exportMeta": {
+        "exporter": "WeFlow"
+      },
+      "privacyLevel": "private",
+      "availability": "original",
+      "completeness": "continuous",
+      "timestamp": "2025-10-14T19:30:00+08:00",
+      "timestampGranularity": "minute",
+      "timestampSource": "embedded",
+      "threadId": "wechat-main",
+      "speakerHints": ["我", "TA-A备注名"],
+      "relationRelevance": 0.82,
+      "memoryCandidateType": "shared_moment",
+      "sampleEligible": true,
+      "parserAdapter": "weflow_raw_importer",
+      "parser": {
+        "collectionPath": "messages",
+        "messageIdField": "id",
+        "speakerField": "speaker",
+        "timestampField": "timestamp",
+        "textField": "text",
+        "typeField": "type",
+        "mediaPathField": "mediaPath",
+        "replyToField": "replyTo",
+        "threadIdField": "threadId"
+      },
+      "tags": ["wechat", "主聊天"]
+    },
+    {
+      "evidenceId": "ta-a-image-001",
+      "relationTarget": "ta_a",
+      "sourcePlatform": "wechat",
+      "sourceTool": "manual",
+      "sourceFormat": "screenshot_bundle",
+      "sourceType": "image_file",
+      "originPath": "data/evidence/raw/ta_a/images/rain-wall.jpg",
+      "privacyLevel": "private",
+      "availability": "original",
+      "completeness": "fragmented",
+      "timestamp": "2025-10-14T19:40:00+08:00",
+      "timestampGranularity": "minute",
+      "timestampSource": "manual",
+      "threadId": "wechat-main",
+      "speakerHints": ["我"],
+      "relationRelevance": 0.85,
+      "memoryCandidateType": "shared_moment",
+      "sampleEligible": true,
+      "description": "旧城墙雨后慢走相关图片"
+    }
+  ]
+}

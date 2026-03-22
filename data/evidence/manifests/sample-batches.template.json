@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "batches": [
+    {
+      "batchId": "batch-a1",
+      "relationTarget": "ta_a",
+      "label": "TA-A 微信与图片小样本",
+      "evidenceIds": [
+        "ta-a-wechat-main-001",
+        "ta-a-image-001"
+      ],
+      "notes": "先验证时间线、说话人归属和共同记忆候选抽取"
+    }
+  ]
+}

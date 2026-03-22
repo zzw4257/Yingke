@@ -1,0 +1,29 @@
+.DS_Store
+.idea/
+*.iml
+.env
+.env.*
+!.env.example
+
+# Android
+android/.gradle/
+android/local.properties
+android/**/build/
+
+# Node / bridge
+bridge/node_modules/
+bridge/dist/
+bridge/.env
+
+# Misc
+coverage/
+tmp/
+
+# Local evidence workspace
+data/evidence/raw/*
+!data/evidence/raw/README.md
+data/evidence/derived/*
+!data/evidence/derived/README.md
+data/evidence/manifests/*.json
+!data/evidence/manifests/*.template.json
+!data/evidence/manifests/README.md

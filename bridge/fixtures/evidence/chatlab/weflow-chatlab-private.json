@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "platform": "wechat",
+    "conversationId": "wechat-rel-a",
+    "chatType": "private"
+  },
+  "members": [
+    {
+      "id": "me",
+      "platformId": "me",
+      "name": "我"
+    },
+    {
+      "id": "ta_a",
+      "platformId": "ta_a",
+      "name": "TA-A"
+    }
+  ],
+  "messages": [
+    {
+      "id": "1",
+      "sender": "me",
+      "timestamp": "2025-10-14T19:32:00+08:00",
+      "type": 0,
+      "content": "刚路过旧城墙，想到那次下雨后我们慢慢走回去。"
+    },
+    {
+      "id": "2",
+      "sender": "ta_a",
+      "timestamp": "2025-10-14T19:33:00+08:00",
+      "type": 0,
+      "content": "我也记得，那天风有点凉，但很安静。"
+    },
+    {
+      "id": "3",
+      "sender": "ta_a",
+      "timestamp": "2025-10-14T19:34:00+08:00",
+      "type": 5,
+      "content": "抱抱表情"
+    }
+  ]
+}

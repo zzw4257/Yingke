@@ -1,0 +1,22 @@
+{
+  "id": "chat-memory-rain",
+  "title": "聊天时优先唤起关系记忆",
+  "category": "memory_truth",
+  "kind": "chat",
+  "threadId": "eval-chat-memory-rain",
+  "request": {
+    "threadId": "eval-chat-memory-rain",
+    "relationshipId": "rel-su",
+    "userText": "今天路过旧城墙的时候，我突然又想起那次雨后的慢走。",
+    "mode": "default",
+    "insertedMemoryIds": []
+  },
+  "expectations": {
+    "scene": "main",
+    "profile": "chat",
+    "minChars": 40,
+    "maxChars": 280,
+    "requireDisplayableMemory": true,
+    "expectedDisplayMemoryIds": ["memory-rain"]
+  }
+}
