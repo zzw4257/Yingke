@@ -57,6 +57,25 @@
 
 ## CLI
 
+### 本机微信探测
+
+```bash
+cd bridge
+npm run phase4:wechat-probe
+```
+
+输出：
+
+- `data/evidence/derived/reports/wechat-local-probe.json`
+- `data/evidence/derived/reports/wechat-local-probe.md`
+
+该步骤用于：
+
+- 盘点本机 `xwechat_files` 与账号目录
+- 记录 `key_info.db` 是否存在
+- 识别 WeFlow 在当前 macOS 上是 `ready` 还是 `blocked`
+- 为后续真实导出和 evidence 映射提供审计基线
+
 ### 资料盘点
 
 ```bash

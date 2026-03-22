@@ -8,6 +8,7 @@
     "build": "tsc -p tsconfig.json",
     "start": "node dist/server/index.js",
     "phase4:inventory": "tsx src/evidence/cli.ts inventory",
+    "phase4:wechat-probe": "tsx src/evidence/wechat-local.ts",
     "phase4:sample": "tsx src/evidence/cli.ts sample",
     "eval:quick": "tsx src/evals/run-evals.ts quick",
     "eval:judge": "tsx src/evals/run-evals.ts judge"

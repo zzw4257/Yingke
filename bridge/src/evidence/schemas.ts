@@ -230,7 +230,7 @@ export const acquisitionProbeResultSchema = z.object({
   hostArch: z.string().min(1),
   supportedOnHost: z.boolean(),
   installed: z.boolean(),
-  status: z.enum(["ready", "needs_install", "unsupported"]),
+  status: z.enum(["ready", "needs_install", "unsupported", "blocked"]),
   pathHint: z.string().optional(),
   notes: z.array(z.string()).default([]),
 });

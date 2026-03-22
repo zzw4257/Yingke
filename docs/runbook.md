@@ -57,6 +57,24 @@ npm run phase4:inventory
 
 - `data/evidence/derived/reports/inventory-report.json`
 
+### 2.5. 先做本机微信资料探测
+
+```bash
+cd bridge
+npm run phase4:wechat-probe
+```
+
+输出：
+
+- `data/evidence/derived/reports/wechat-local-probe.json`
+- `data/evidence/derived/reports/wechat-local-probe.md`
+
+用于：
+
+- 识别本机 `xwechat_files` 是否存在
+- 枚举账号目录、关键 DB 与 `key_info.db`
+- 标记 WeFlow 当前是 `ready` 还是 `blocked`
+
 ### 3. 跑小样本标准化与候选导出
 
 ```bash
